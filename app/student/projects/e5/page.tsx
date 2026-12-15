@@ -9,7 +9,7 @@ export default function Projects() {
       <SwitchPages />
 
       <HeroCategoryProject
-        title="Course Projects"
+        title="Projects & Experience"
         description="Discover the projects I completed as part of my coursework at City College of Calamba."
       />
       <GridProject projects={projects_e5} />
