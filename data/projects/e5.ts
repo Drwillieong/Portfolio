@@ -6,7 +6,7 @@ export const projects_e5: ProjectProps[] = [
   {
     title: "eFinance – Finance Application Kiosk",
     desc: "Built a role-based desktop kiosk for Finance users to access company applications, including SAP, with centralized user and application management.",
-    role: "Desktop Developer",
+    role: "Full-Stack Developer",
     stack: ["C#", "Windows Forms", ".NET"],
     list: {
       githubLink: "",
@@ -20,7 +20,7 @@ export const projects_e5: ProjectProps[] = [
   {
     title: "Production Transition Checklist – Report Generation",
     desc: "Created Crystal Reports integrated with the production database to generate transition checklists.",
-    role: "Report Developer",
+    role: "SAP Developer",
     stack: ["Crystal Reports", "MsSQL", "SAP"],
     list: {
       githubLink: "",
@@ -34,7 +34,7 @@ export const projects_e5: ProjectProps[] = [
   {
     title: "Transition Checklist – Desktop Application",
     desc: "Built a C# desktop application integrated with Crystal Reports to view and print production transition checklists.",
-    role: "Desktop Developer",
+    role: "Full-Stack Developer",
     stack: ["C#", "Windows Forms","Crystal Reports"],
     list: {
       githubLink: "",

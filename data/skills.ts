@@ -105,6 +105,13 @@ export const Frameworks: StackProps[] = [
     categorie: "Databases & Cloud",
     link: "https://www.mysql.com",
   },
+    {
+    id: 7,
+    name: "SQL Server",
+    image: "/images/skills/SqlServer.jpg",
+    categorie: "Databases & Cloud",
+    link: "https://www.microsoft.com/en-us/sql-server/",
+  },
   {
     id: 8,
     name: "Firebase",
@@ -112,7 +119,13 @@ export const Frameworks: StackProps[] = [
     categorie: "Databases & Cloud",
     link: "https://firebase.google.com",
   },
-  
+  {
+    id: 9,
+    name: "Convex",
+    image: "/images/skills/convex.svg",
+    categorie: "Databases & Cloud",
+    link: "https://www.convex.dev",
+  },
 ];
 
 export const Logiciels: StackProps[] = [
@@ -123,7 +136,7 @@ export const Logiciels: StackProps[] = [
     categorie: "Tools & Utilities",
     link: "https://git-scm.com/",
   },
-  {
+  /*{
     id: 2,
     name: "Computer Hardware & Networking",
     image: "/images/skills/hardware.svg",
@@ -136,5 +149,12 @@ export const Logiciels: StackProps[] = [
     image: "/images/skills/troubleshooting.svg",
     categorie: "Tools & Utilities",
     link: "https://www.comptia.org/certifications/a",
+  }, */
+  {
+    id: 4,
+    name: "SAP Crystal Reports",
+    image: "/images/skills/Sap.jpg",
+    categorie: "Reporting",
+    link: "https://www.sap.com/products/technology-platform/crystal-reports.html",
   },
 ];
