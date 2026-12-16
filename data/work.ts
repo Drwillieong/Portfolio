@@ -29,8 +29,8 @@ export const workData: ArticleXpProps[] = [
         title: "Software development and IT support",
         bulletPoints: [
           "Worked on projects using C# .NET Framework(ASP.NET MVC, Windows Forms).",
-          "Troubleshot computer and software issues.",
-          "Assisted with basic networking and connectivity troubleshooting.",
+          "Troubleshot computer and software issues."
+
         ],
       },
     ],

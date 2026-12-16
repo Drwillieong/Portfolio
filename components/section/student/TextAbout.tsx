@@ -17,8 +17,10 @@ export default function TextAboutStud() {
         <TextLink text="TypeScript" url="#skills" />,{" "}
          <TextLink text="PHP" url="#skills" />,{" "}
           <TextLink text="C#" url="#skills" />,{" "}
-         <TextLink text="Node.js" url="#skills" /> and{" "}
+         <TextLink text="Node.js" url="#skills" /> 
         <TextLink text="MySql" url="#skills" />,{" "}
+         <TextLink text="SqlServer" url="#skills" />,{" "} and{" "}
+          <TextLink text="Convex" url="#skills" />,{" "}
        
        
         
