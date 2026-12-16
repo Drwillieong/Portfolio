@@ -22,7 +22,7 @@ export const projects_e6: ProjectProps[] = [
     stack: ["Next.js", "React", "Tailwind CSS", "TypeScript"],
     list: {
       githubLink: "https://github.com/Drwillieong",
-      documentationLink: "",
+      documentationLink: "/projets/perso/docs/Portfolio.pdf",
       websiteLink: "https://kevinbolado.netlify.app/",
     },
     image: ["/projets/perso/images/kevinbolado.jpg"],

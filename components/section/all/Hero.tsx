@@ -34,19 +34,11 @@ function Hero() {
             Full-Stack Developer &amp; BS Information Technology Student
           </p>
 
-          {/* Location and Time */}
+          {/* Location */}
           <div className="flex items-center gap-2 text-muted-foreground text-sm">
             <span className="inline-flex items-center gap-1.5">
               <MapPin size={16} />
               Calamba City, Laguna, Philippines
-            </span>
-            <span>·</span>
-            <span>
-              {new Date().toLocaleTimeString([], {
-                hour: "2-digit",
-                minute: "2-digit",
-              })}
-            
             </span>
           </div>
         </div>
@@ -101,3 +93,4 @@ function Hero() {
 }
 
 export default Hero;
+
